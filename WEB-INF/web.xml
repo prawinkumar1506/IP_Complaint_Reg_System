@@ -1,11 +1,11 @@
 <web-app>
 <servlet>
-<servlet-name>Hello</servlet-name>
-<servlet-class>Hello</servlet-class>
+<servlet-name>Hello1</servlet-name>
+<servlet-class>Hello1</servlet-class>
 
 </servlet>
 <servlet-mapping>
-<servlet-name>Hello</servlet-name>
-<url-pattern>/mass</url-pattern>
+<servlet-name>Hello1</servlet-name>
+<url-pattern>/form</url-pattern>
 </servlet-mapping>
 </web-app>

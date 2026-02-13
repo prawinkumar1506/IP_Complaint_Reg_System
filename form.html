@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COMPLAINT REGISTRATION FORM</title>
+</head>
+<body>
+    <h1>REG FORM</h1>
+    <form id="form" action="form" method="post">
+        <input type="text" id="name" name="name" placeholder="namee">
+        <br>
+        <br>
+        <input type="text" id="email" name="email" placeholder="email">
+        <br>
+        <br>
+        <input type="password" id="password" name="password" placeholder="password">
+        <br>
+        <br>
+        <!-- COMPLAINT CATEGORY:
+        <br>
+        <br>
+        <input type="radio" id="cat" name="complaint" value="complaint">unfair practice
+        <br>
+        <br>
+        <input type="radio" id="cat" name="complaint" value="complaint">pricing
+        <br>
+        <br>
+        <input type="radio" id="cat" name="complaint" value="complaint">lack of service
+        <br>
+        <br>
+        <input type="radio" id="cat" name="complaint" value="complaint">others
+
+        <br>
+        <br> -->
+        <label for="category">complaint category</label>
+        <select id="category" name="category">
+            <option value="">-- select category --</option>
+            <option value="unfair practice">unfair practice</option>
+            <option value="pricing">pricing</option>
+            <option value="lack of service">lack of service</option>
+            <option value="others">others</option>
+        </select>
+        <br>
+        <br>
+        <textarea name="complaint_description" id="desc" placeholder="complaint desc in 100 words" rows="20" cols="100"></textarea>
+        <br>
+        <br>
+        <input type="submit" id="submit" value="submit">
+        <br>
+        <br>
+    </form>
+    <script src="form.js"></script>
+    
+</body>
+</html>
