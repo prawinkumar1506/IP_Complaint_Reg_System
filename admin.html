@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ADMIN LOGIN</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="page single">
+        <section class="panel">
+            <h1>Admin Login</h1>
+            <p class="muted">Use your admin credentials to manage complaints.</p>
+            <form action="admin" method="post" class="stack">
+                <label for="aname">Admin name</label>
+                <input type="text" id="aname" name="aname" placeholder="admin" autocomplete="username">
+
+                <label for="apass">Password</label>
+                <input type="password" id="apass" name="apass" placeholder="password" autocomplete="current-password">
+
+                <p id="admin-error" class="error-msg" role="alert"></p>
+
+                <input type="submit" id="submit" value="Sign in" class="primary">
+            </form>
+        </section>
+    </div>
+    <script src="admin.js"></script>
+</body>
+</html>

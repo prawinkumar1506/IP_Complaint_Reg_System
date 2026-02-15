@@ -4,52 +4,51 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>COMPLAINT REGISTRATION FORM</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>REG FORM</h1>
-    <form id="form" action="form" method="post">
-        <input type="text" id="name" name="name" placeholder="namee">
-        <br>
-        <br>
-        <input type="text" id="email" name="email" placeholder="email">
-        <br>
-        <br>
-        <input type="password" id="password" name="password" placeholder="password">
-        <br>
-        <br>
-        <!-- COMPLAINT CATEGORY:
-        <br>
-        <br>
-        <input type="radio" id="cat" name="complaint" value="complaint">unfair practice
-        <br>
-        <br>
-        <input type="radio" id="cat" name="complaint" value="complaint">pricing
-        <br>
-        <br>
-        <input type="radio" id="cat" name="complaint" value="complaint">lack of service
-        <br>
-        <br>
-        <input type="radio" id="cat" name="complaint" value="complaint">others
+    <div class="page">
+        <section class="panel form-panel">
+            <h1>Complaint Registration</h1>
+            <p class="muted">Fill out the form and submit your complaint.</p>
+            <form id="form" action="form" method="post" class="stack">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name">
 
-        <br>
-        <br> -->
-        <label for="category">complaint category</label>
-        <select id="category" name="category">
-            <option value="">-- select category --</option>
-            <option value="unfair practice">unfair practice</option>
-            <option value="pricing">pricing</option>
-            <option value="lack of service">lack of service</option>
-            <option value="others">others</option>
-        </select>
-        <br>
-        <br>
-        <textarea name="complaint_description" id="desc" placeholder="complaint desc in 100 words" rows="20" cols="100"></textarea>
-        <br>
-        <br>
-        <input type="submit" id="submit" value="submit">
-        <br>
-        <br>
-    </form>
+                <label for="email">Email</label>
+                <input type="text" id="email" name="email" placeholder="prawin@example.com">
+
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="password">
+
+                <label for="category">Complaint category</label>
+                <select id="category" name="category">
+                    <option value="">-- select category --</option>
+                    <option value="unfair practice">unfair practice</option>
+                    <option value="pricing">pricing</option>
+                    <option value="lack of service">lack of service</option>
+                    <option value="others">others</option>
+                </select>
+
+                <label for="desc">Complaint description</label>
+                <textarea name="complaint_description" id="desc" placeholder="Describe your complaint in 100 words" rows="6"></textarea>
+
+                <input type="submit" id="submit" value="Submit complaint" class="primary">
+            </form>
+        </section>
+
+        <aside class="panel track-panel">
+            <h2>Track Your Complaint</h2>
+            <p class="muted">Enter your name or email to view status.</p>
+            <form id="track-form" class="stack">
+                <label for="track-query">Name or email</label>
+                <input type="text" id="track-query" name="track-query" placeholder="e.g. prawin@ssn.com">
+                <button type="submit" class="secondary">Check status</button>
+            </form>
+            <p id="track-status" class="muted"></p>
+            <div id="track-results" class="results"></div>
+        </aside>
+    </div>
     <script src="form.js"></script>
     
 </body>
