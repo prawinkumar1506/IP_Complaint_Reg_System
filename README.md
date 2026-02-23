@@ -39,7 +39,7 @@ Demo/
 ### 1) Create the database
 
 ```sql
-CREATE DATABASE spk;
+CREATE DATABASE IF NOT EXISTS spk ;
 ```
 
 ### 2) Create the complaints table
@@ -47,7 +47,7 @@ CREATE DATABASE spk;
 ```sql
 USE spk;
 
-CREATE TABLE complaints (
+CREATE TABLE IF NOT EXISTS complaints (
   complaint_id INT AUTO_INCREMENT PRIMARY KEY,
   name VARCHAR(100) NOT NULL,
   email VARCHAR(150) NOT NULL,
